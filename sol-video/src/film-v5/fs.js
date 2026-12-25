@@ -1,0 +1,7 @@
+const {chromium}=require('/opt/node-tools/node_modules/playwright');const fs=require('fs');
+(async()=>{const [,,k,n,times,out,w='960',extra='']=process.argv;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage();p.on('console',m=>/GPU stall/.test(m.text())||console.log('LOG',m.text().slice(0,900)));p.on('pageerror',e=>console.log('ERR',e.message));
+await p.goto(`http://127.0.0.1:8123/film.html?w=${w}`+extra);await p.waitForFunction('window.ready',null,{timeout:60000});
+const I=await p.evaluate(()=>({d:DUR,p:portalTimes,n:names,c:contactTimes,e:events,s:steps}));if(k==0)fs.writeFileSync('o/info.json',JSON.stringify(I));
+let ts=times.startsWith('W')?null:times.split(',').map(Number);if(!ts){ // Wa,b fractions through every world
+ const fr=times.slice(1).split('|')[0].split(',').map(Number),sel=(times.split('|')[1]||'').split(',').filter(Boolean).map(Number);ts=[];I.n.forEach((id,i)=>{if(sel.length&&!sel.includes(id))return;const a=i?I.p[i-1]:0,z=i<I.p.length?I.p[i]:I.d;for(const f of fr)ts.push([a+(z-a)*f,`${String(id).padStart(2,'0')}_${Math.round(f*100)}`])})}else ts=ts.map(t=>[t,String(t)]);
+const c=Math.ceil(ts.length/n);for(const[t,nm]of ts.slice(k*c,(+k+1)*c)){const d=await p.evaluate(t=>shot(t),t);fs.writeFileSync(`${out}/${nm}.jpg`,Buffer.from(d.split(',')[1],'base64'))}await b.close()})()

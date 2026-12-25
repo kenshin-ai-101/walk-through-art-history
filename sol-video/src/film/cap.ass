@@ -1,0 +1,95 @@
+[Script Info]
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Italic,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV
+Style: E,Liberation Serif,46,&H10FFFFFF,&H60000000,&H70000000,0,1,1,1.4,1.6,1,64,64,84
+Style: Z,WenQuanYi Zen Hei,25,&H18FFFFFF,&H60000000,&H70000000,0,0,1,1.2,1.4,1,66,64,50
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 0,0:00:00.90,0:00:06.18,E,{\fad(300,220)}1  Romanticism
+Dialogue: 0,0:00:00.90,0:00:06.18,Z,{\fad(300,220)}浪漫主义
+Dialogue: 0,0:00:06.42,0:00:10.01,E,{\fad(300,220)}2  Fauvism
+Dialogue: 0,0:00:06.42,0:00:10.01,Z,{\fad(300,220)}野兽派
+Dialogue: 0,0:00:10.25,0:00:15.01,E,{\fad(300,220)}3  Impressionism
+Dialogue: 0,0:00:10.25,0:00:15.01,Z,{\fad(300,220)}印象派
+Dialogue: 0,0:00:15.25,0:00:18.85,E,{\fad(300,220)}4  Pointillism
+Dialogue: 0,0:00:15.25,0:00:18.85,Z,{\fad(300,220)}点彩派
+Dialogue: 0,0:00:19.09,0:00:22.68,E,{\fad(300,220)}5  Art Nouveau
+Dialogue: 0,0:00:19.09,0:00:22.68,Z,{\fad(300,220)}新艺术
+Dialogue: 0,0:00:22.92,0:00:26.51,E,{\fad(300,220)}6  Byzantine
+Dialogue: 0,0:00:22.92,0:00:26.51,Z,{\fad(300,220)}拜占庭
+Dialogue: 0,0:00:26.75,0:00:30.35,E,{\fad(300,220)}7  Expressionism
+Dialogue: 0,0:00:26.75,0:00:30.35,Z,{\fad(300,220)}表现主义
+Dialogue: 0,0:00:30.59,0:00:34.18,E,{\fad(300,220)}8  Renaissance
+Dialogue: 0,0:00:30.59,0:00:34.18,Z,{\fad(300,220)}文艺复兴
+Dialogue: 0,0:00:34.42,0:00:38.01,E,{\fad(300,220)}9  Mannerism
+Dialogue: 0,0:00:34.42,0:00:38.01,Z,{\fad(300,220)}矫饰主义
+Dialogue: 0,0:00:38.25,0:00:41.85,E,{\fad(300,220)}10  Baroque
+Dialogue: 0,0:00:38.25,0:00:41.85,Z,{\fad(300,220)}巴洛克
+Dialogue: 0,0:00:42.09,0:00:45.68,E,{\fad(300,220)}11  Rococo
+Dialogue: 0,0:00:42.09,0:00:45.68,Z,{\fad(300,220)}洛可可
+Dialogue: 0,0:00:45.92,0:00:49.51,E,{\fad(300,220)}12  Neoclassicism
+Dialogue: 0,0:00:45.92,0:00:49.51,Z,{\fad(300,220)}新古典主义
+Dialogue: 0,0:00:49.75,0:00:53.35,E,{\fad(300,220)}13  Realism
+Dialogue: 0,0:00:49.75,0:00:53.35,Z,{\fad(300,220)}现实主义
+Dialogue: 0,0:00:53.59,0:00:57.18,E,{\fad(300,220)}14  Pre-Raphaelite
+Dialogue: 0,0:00:53.59,0:00:57.18,Z,{\fad(300,220)}拉斐尔前派
+Dialogue: 0,0:00:57.42,0:01:01.35,E,{\fad(300,220)}15  Symbolism
+Dialogue: 0,0:00:57.42,0:01:01.35,Z,{\fad(300,220)}象征主义
+Dialogue: 0,0:01:01.59,0:01:06.35,E,{\fad(300,220)}16  Shan Shui
+Dialogue: 0,0:01:01.59,0:01:06.35,Z,{\fad(300,220)}山水
+Dialogue: 0,0:01:06.59,0:01:10.51,E,{\fad(300,220)}17  Tenebrism
+Dialogue: 0,0:01:06.59,0:01:10.51,Z,{\fad(300,220)}暗色调主义
+Dialogue: 0,0:01:10.75,0:01:14.35,E,{\fad(300,220)}18  Gothic
+Dialogue: 0,0:01:10.75,0:01:14.35,Z,{\fad(300,220)}哥特
+Dialogue: 0,0:01:14.59,0:01:17.85,E,{\fad(300,220)}19  Neo-Expressionism
+Dialogue: 0,0:01:14.59,0:01:17.85,Z,{\fad(300,220)}新表现主义
+Dialogue: 0,0:01:18.09,0:01:21.35,E,{\fad(300,220)}20  Abstract Expressionism
+Dialogue: 0,0:01:18.09,0:01:21.35,Z,{\fad(300,220)}抽象表现主义
+Dialogue: 0,0:01:21.59,0:01:24.85,E,{\fad(300,220)}21  Art Informel
+Dialogue: 0,0:01:21.59,0:01:24.85,Z,{\fad(300,220)}非形式艺术
+Dialogue: 0,0:01:25.09,0:01:28.35,E,{\fad(300,220)}23  Geometric Abstraction
+Dialogue: 0,0:01:25.09,0:01:28.35,Z,{\fad(300,220)}几何抽象
+Dialogue: 0,0:01:28.59,0:01:31.85,E,{\fad(300,220)}26  Constructivism
+Dialogue: 0,0:01:28.59,0:01:31.85,Z,{\fad(300,220)}构成主义
+Dialogue: 0,0:01:32.09,0:01:36.35,E,{\fad(300,220)}28  Bauhaus
+Dialogue: 0,0:01:32.09,0:01:36.35,Z,{\fad(300,220)}包豪斯
+Dialogue: 0,0:01:36.59,0:01:40.01,E,{\fad(300,220)}29  Dada
+Dialogue: 0,0:01:36.59,0:01:40.01,Z,{\fad(300,220)}达达主义
+Dialogue: 0,0:01:40.25,0:01:43.85,E,{\fad(300,220)}32  Tonalism
+Dialogue: 0,0:01:40.25,0:01:43.85,Z,{\fad(300,220)}色调主义
+Dialogue: 0,0:01:44.09,0:01:47.68,E,{\fad(300,220)}33  Cubism
+Dialogue: 0,0:01:44.09,0:01:47.68,Z,{\fad(300,220)}立体主义
+Dialogue: 0,0:01:47.92,0:01:51.51,E,{\fad(300,220)}34  Surrealism
+Dialogue: 0,0:01:47.92,0:01:51.51,Z,{\fad(300,220)}超现实主义
+Dialogue: 0,0:01:51.75,0:01:55.35,E,{\fad(300,220)}35  Post-Impressionism
+Dialogue: 0,0:01:51.75,0:01:55.35,Z,{\fad(300,220)}后印象派
+Dialogue: 0,0:01:55.59,0:01:59.18,E,{\fad(300,220)}36  Futurism
+Dialogue: 0,0:01:55.59,0:01:59.18,Z,{\fad(300,220)}未来主义
+Dialogue: 0,0:01:59.42,0:02:03.01,E,{\fad(300,220)}37  Pop Art
+Dialogue: 0,0:01:59.42,0:02:03.01,Z,{\fad(300,220)}波普艺术
+Dialogue: 0,0:02:03.25,0:02:06.85,E,{\fad(300,220)}38  Art Deco
+Dialogue: 0,0:02:03.25,0:02:06.85,Z,{\fad(300,220)}装饰艺术
+Dialogue: 0,0:02:07.09,0:02:10.68,E,{\fad(300,220)}39  Steampunk
+Dialogue: 0,0:02:07.09,0:02:10.68,Z,{\fad(300,220)}蒸汽朋克
+Dialogue: 0,0:02:10.92,0:02:14.51,E,{\fad(300,220)}40  Clockpunk
+Dialogue: 0,0:02:10.92,0:02:14.51,Z,{\fad(300,220)}发条朋克
+Dialogue: 0,0:02:14.75,0:02:18.35,E,{\fad(300,220)}41  Dieselpunk
+Dialogue: 0,0:02:14.75,0:02:18.35,Z,{\fad(300,220)}柴油朋克
+Dialogue: 0,0:02:18.59,0:02:22.18,E,{\fad(300,220)}42  Atompunk
+Dialogue: 0,0:02:18.59,0:02:22.18,Z,{\fad(300,220)}原子朋克
+Dialogue: 0,0:02:22.42,0:02:26.01,E,{\fad(300,220)}43  Raypunk
+Dialogue: 0,0:02:22.42,0:02:26.01,Z,{\fad(300,220)}射线朋克
+Dialogue: 0,0:02:26.25,0:02:29.85,E,{\fad(300,220)}44  Cyberpunk
+Dialogue: 0,0:02:26.25,0:02:29.85,Z,{\fad(300,220)}赛博朋克
+Dialogue: 0,0:02:30.09,0:02:33.68,E,{\fad(300,220)}45  Biopunk
+Dialogue: 0,0:02:30.09,0:02:33.68,Z,{\fad(300,220)}生物朋克
+Dialogue: 0,0:02:33.92,0:02:37.51,E,{\fad(300,220)}46  Lunarpunk
+Dialogue: 0,0:02:33.92,0:02:37.51,Z,{\fad(300,220)}月光朋克
+Dialogue: 0,0:02:37.75,0:02:41.35,E,{\fad(300,220)}47  Solarpunk
+Dialogue: 0,0:02:37.75,0:02:41.35,Z,{\fad(300,220)}太阳朋克
+Dialogue: 0,0:02:41.59,0:02:45.18,E,{\fad(300,220)}49  Photorealism
+Dialogue: 0,0:02:41.59,0:02:45.18,Z,{\fad(300,220)}照相写实主义
+Dialogue: 0,0:02:45.42,0:02:51.42,E,{\fad(300,220)}50  Luminism
+Dialogue: 0,0:02:45.42,0:02:51.42,Z,{\fad(300,220)}光色主义

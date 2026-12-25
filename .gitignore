@@ -1,0 +1,5 @@
+.DS_Store
+*.mp4
+*.MP4
+# 超过 GitHub 单文件 100 MB 上限，内容已全部解压在 sol-video/ 与 art-styles/
+sol-video/sol-code-and-images.zip

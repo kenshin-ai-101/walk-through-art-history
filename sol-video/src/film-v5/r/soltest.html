@@ -1,0 +1,14 @@
+<!doctype html><body style="margin:0"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';import {makeSol} from './dog.js';
+THREE.ColorManagement.enabled=false;const W=960,H=540;const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H,false);R.autoClear=false;R.outputColorSpace=THREE.LinearSRGBColorSpace;document.body.append(R.domElement);
+const NOISE=`float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*vn(p);p=p*2.03+17.;a*=.5;}return s;}`;
+const G={time:{value:0},boil:{value:0},cmin:{value:-1e9},cmax:{value:1e9}};
+const sol=await makeSol({G,px:new THREE.Vector2(W,H),NOISE});
+const cam=new THREE.PerspectiveCamera(34,W/H,.05,50);const bs=new THREE.Scene(),oc=new THREE.OrthographicCamera(-1,1,1,-1,0,1);const bm=new THREE.MeshBasicMaterial({depthTest:false,depthWrite:false});bs.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),bm));
+window.shotS=async(id,file,t,ry,d=3.1)=>{const tx=await new THREE.TextureLoader().loadAsync('p/'+file+'.jpg');bm.map=tx;bm.needsUpdate=true;G.time.value=t;G.boil.value=Math.floor(t*9);
+ cam.position.set(.1,1.05,d);cam.lookAt(.05,.55,0);cam.updateMatrixWorld();sol.style(id);sol.time(t);sol.place(0,0,ry);R.setRenderTarget(null);R.clear();R.render(bs,oc);R.clearDepth();sol.draw(R,cam,{t});return R.domElement.toDataURL('image/jpeg',.93)};
+window.ready=1;
+</script>
